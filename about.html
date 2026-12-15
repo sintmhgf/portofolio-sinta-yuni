@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Saya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header-container"></div>
+    <div class="judul">
+        <h1>Tentang Saya</h1>
+    </div>
+    
+    <main class="container">
+        <section class="hero">
+            <div class="kiri">
+                <h4>HELLO SAYA</h4>
+                <h1>Sinta Yuni <br>Lestari</h1>
+                <a href="cv.pdf" class="btn-primary" download>Download CV</a>
+            </div>
+            <div class="tengah">
+                <img src="foto.png" alt="Foto Sinta Yuni Lestari">
+            </div>
+            <div class="kanan">
+                <p>Mahasiswi S1 Informatika di Universitas Perwira Purbalingga yang memiliki ketertarikan pada pengembangan tampilan web. Berbekal dasar dari SMK Multimedia, saya senang memadukan sisi kreatif desain dengan struktur kode yang rapi.</p>
+                <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bagian Keahlian (Clean Minimalist Marquee 2 Baris) -->
+    <section class="tech-showcase-wrapper">
+        <div class="tech-header">
+            <h1>Teknologi &amp; <span>Tools.</span></h1>
+            <p>Bahasa pemrograman, database, dan aplikasi yang biasa saya gunakan.</p>
+        </div>
+
+        <div class="marquee-wrapper">
+            <!-- Baris 1: Bergerak ke Kiri (Web, Database, Deploy & Terminal - 8 Item) -->
+            <div class="marquee-row scroll-left">
+                <div class="marquee-track">
+                    <!-- Set 1 -->
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/>
+                            <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/>
+                            <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/>
+                            <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/>
+                        </svg>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/>
+                            <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"/>
+                            <path fill="#fff" d="M64 51.429h18.302l1.264-14.163H64V23.435h34.682l-.332 3.711-3.4 38.114H64V51.429z"/>
+                            <path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018V87.349z"/>
+                            <path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"/>
+                            <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.048 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711H64z"/>
+                        </svg>
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect width="112" height="112" x="8" y="8" rx="18" fill="#F7DF1E"/>
+                            <path fill="#1E1E1E" d="M77.5 91.2c2.4 3.9 5.5 6.8 11 6.8 4.6 0 7.6-2.3 7.6-5.5 0-3.8-3-5.2-8.1-7.4l-2.8-1.2c-8-3.4-13.3-7.7-13.3-16.7 0-8.3 6.3-14.6 16.2-14.6 7 0 12.1 2.4 15.7 8.8l-8.6 5.5c-1.9-3.4-3.9-4.7-7.1-4.7-3.2 0-5.3 2.1-5.3 4.7 0 3.3 2.1 4.7 6.8 6.7l2.8 1.2c9.4 4 14.7 8.1 14.7 17.4 0 10-7.8 15.4-18.3 15.4-10.3 0-16.9-4.9-20.1-11.3l8.8-5.1zm-37.4 1c1.7 3 3.2 5.6 6.9 5.6 3.5 0 5.8-1.4 5.8-6.8V53.3h10.8v37.9c0 11.5-6.7 16.7-16.6 16.7-8.9 0-14-4.6-16.6-10.1l9.7-5.6z"/>
+                        </svg>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#00758F" d="M22 86h10V56l12 18h4l12-18v30h10V42H60L46 63 32 42H22v44z"/>
+                            <path fill="#F29111" d="M76 54h10l7 18 7-18h10L95 92c-3 7-7 10-14 10h-5v-8h4c3 0 5-1 6-5l1-3-11-32z"/>
+                            <path fill="#00758F" d="M22 34c24-12 58-12 84 0-26-7-58-7-84 0z"/>
+                        </svg>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <ellipse cx="64" cy="34" rx="40" ry="14" fill="#6C78AF"/>
+                            <path fill="#6C78AF" d="M24 34v22c0 7.7 17.9 14 40 14s40-6.3 40-14V34c0 7.7-17.9 14-40 14S24 41.7 24 34z"/>
+                            <path fill="#F89C0E" d="M24 62v22c0 7.7 17.9 14 40 14s40-6.3 40-14V62c0 7.7-17.9 14-40 14S24 69.7 24 62z"/>
+                            <ellipse cx="64" cy="34" rx="34" ry="10" fill="#8993BE"/>
+                        </svg>
+                        <span>phpMyAdmin</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <circle cx="64" cy="64" r="52" fill="#111111"/>
+                            <path fill="#FFFFFF" d="M64 34L94 86H34L64 34z"/>
+                        </svg>
+                        <span>Vercel</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#00C7B7" d="M64 12L116 64 64 116 12 64 64 12z"/>
+                            <path fill="#FFFFFF" d="M48 82V46h11l14 21V46h10v36H73L58 60v22H48z"/>
+                        </svg>
+                        <span>Netlify</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="12" y="20" width="104" height="88" rx="16" fill="#1E1E1E"/>
+                            <path fill="#3B82F6" d="M12 36c0-8.8 7.2-16 16-16h72c8.8 0 16 7.2 16 16v8H12v-8z"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M34 62l16 14-16 14"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" d="M60 90h24"/>
+                        </svg>
+                        <span>CMD</span>
+                    </div>
+
+                    <!-- Set 2 (Duplikat untuk loop seamless) -->
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/>
+                            <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/>
+                            <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/>
+                            <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/>
+                        </svg>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/>
+                            <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"/>
+                            <path fill="#fff" d="M64 51.429h18.302l1.264-14.163H64V23.435h34.682l-.332 3.711-3.4 38.114H64V51.429z"/>
+                            <path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018V87.349z"/>
+                            <path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"/>
+                            <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.048 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711H64z"/>
+                        </svg>
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect width="112" height="112" x="8" y="8" rx="18" fill="#F7DF1E"/>
+                            <path fill="#1E1E1E" d="M77.5 91.2c2.4 3.9 5.5 6.8 11 6.8 4.6 0 7.6-2.3 7.6-5.5 0-3.8-3-5.2-8.1-7.4l-2.8-1.2c-8-3.4-13.3-7.7-13.3-16.7 0-8.3 6.3-14.6 16.2-14.6 7 0 12.1 2.4 15.7 8.8l-8.6 5.5c-1.9-3.4-3.9-4.7-7.1-4.7-3.2 0-5.3 2.1-5.3 4.7 0 3.3 2.1 4.7 6.8 6.7l2.8 1.2c9.4 4 14.7 8.1 14.7 17.4 0 10-7.8 15.4-18.3 15.4-10.3 0-16.9-4.9-20.1-11.3l8.8-5.1zm-37.4 1c1.7 3 3.2 5.6 6.9 5.6 3.5 0 5.8-1.4 5.8-6.8V53.3h10.8v37.9c0 11.5-6.7 16.7-16.6 16.7-8.9 0-14-4.6-16.6-10.1l9.7-5.6z"/>
+                        </svg>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#00758F" d="M22 86h10V56l12 18h4l12-18v30h10V42H60L46 63 32 42H22v44z"/>
+                            <path fill="#F29111" d="M76 54h10l7 18 7-18h10L95 92c-3 7-7 10-14 10h-5v-8h4c3 0 5-1 6-5l1-3-11-32z"/>
+                            <path fill="#00758F" d="M22 34c24-12 58-12 84 0-26-7-58-7-84 0z"/>
+                        </svg>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <ellipse cx="64" cy="34" rx="40" ry="14" fill="#6C78AF"/>
+                            <path fill="#6C78AF" d="M24 34v22c0 7.7 17.9 14 40 14s40-6.3 40-14V34c0 7.7-17.9 14-40 14S24 41.7 24 34z"/>
+                            <path fill="#F89C0E" d="M24 62v22c0 7.7 17.9 14 40 14s40-6.3 40-14V62c0 7.7-17.9 14-40 14S24 69.7 24 62z"/>
+                            <ellipse cx="64" cy="34" rx="34" ry="10" fill="#8993BE"/>
+                        </svg>
+                        <span>phpMyAdmin</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <circle cx="64" cy="64" r="52" fill="#111111"/>
+                            <path fill="#FFFFFF" d="M64 34L94 86H34L64 34z"/>
+                        </svg>
+                        <span>Vercel</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#00C7B7" d="M64 12L116 64 64 116 12 64 64 12z"/>
+                            <path fill="#FFFFFF" d="M48 82V46h11l14 21V46h10v36H73L58 60v22H48z"/>
+                        </svg>
+                        <span>Netlify</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="12" y="20" width="104" height="88" rx="16" fill="#1E1E1E"/>
+                            <path fill="#3B82F6" d="M12 36c0-8.8 7.2-16 16-16h72c8.8 0 16 7.2 16 16v8H12v-8z"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M34 62l16 14-16 14"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" d="M60 90h24"/>
+                        </svg>
+                        <span>CMD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baris 2: Bergerak ke Kanan (Tools, Desain, Video Editing & Office - 8 Item) -->
+            <div class="marquee-row scroll-right">
+                <div class="marquee-track">
+                    <!-- Set 1 -->
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#0065A9" d="M94.2 14.3L36.5 67.1 17.6 52.8l-7.6 3.8v14.8l7.6 3.8 18.9-14.3 57.7 52.8 23.8-11.4V25.7z"/>
+                            <path fill="#007ACC" d="M94.2 14.3L36.5 67.1l57.7 46.6 23.8-11.4V25.7z"/>
+                            <path fill="#1F9CF0" d="M94.2 14.3v99.4l23.8-11.4V25.7z"/>
+                            <path fill="#fff" opacity=".25" d="M94.2 38.5L56.8 64l37.4 25.5z"/>
+                        </svg>
+                        <span>VS Code</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#F05032" d="M117.7 58.3L69.7 10.3c-3.1-3.1-8.2-3.1-11.3 0L48.3 20.4l12.7 12.7c3-.9 6.4-.3 8.8 2.1 2.4 2.4 3 5.9 2 8.9l12.2 12.2c3-.9 6.5-.3 8.9 2.1 3.3 3.3 3.3 8.7 0 12-3.3 3.3-8.7 3.3-12 0-2.5-2.5-3.1-6.2-1.9-9.3L67.6 49.7v30c.8.4 1.6.9 2.3 1.6 3.3 3.3 3.3 8.7 0 12-3.3 3.3-8.7 3.3-12 0-3.3-3.3-3.3-8.7 0-12 .8-.8 1.8-1.5 2.8-1.9V49.1c-1-.4-2-1.1-2.8-1.9-2.5-2.5-3.1-6.3-1.8-9.4L43.5 25.2 10.3 58.4c-3.1 3.1-3.1 8.2 0 11.3l48 48c3.1 3.1 8.2 3.1 11.3 0l48-48c3.2-3.1 3.2-8.2.1-11.4z"/>
+                        </svg>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#181717" fill-rule="evenodd" clip-rule="evenodd" d="M64 12C35.3 12 12 35.3 12 64c0 23 14.9 42.5 35.6 49.4 2.6.5 3.6-1.1 3.6-2.5 0-1.2-.1-5.3-.1-9.6-13.1 2.4-16.5-3.2-17.5-6.1-.6-1.5-3.1-6.1-5.3-7.3-1.8-1-4.4-3.4-.1-3.5 4.1-.1 7 3.8 8 5.3 4.7 7.9 12.2 5.7 15.2 4.3.5-3.4 1.8-5.7 3.3-7-11.6-1.3-23.7-5.8-23.7-25.7 0-5.7 2-10.3 5.3-14-.5-1.3-2.3-6.6.5-13.8 0 0 4.4-1.4 14.3 5.3 4.2-1.2 8.6-1.7 13-1.7s8.8.6 13 1.7c9.9-6.7 14.3-5.3 14.3-5.3 2.8 7.2 1 12.5.5 13.8 3.3 3.6 5.3 8.2 5.3 14 0 20-12.2 24.4-23.8 25.7 1.9 1.6 3.5 4.8 3.5 9.6 0 7-.1 12.6-.1 14.3 0 1.4.9 3 3.6 2.5C101.1 106.5 116 87 116 64c0-28.7-23.3-52-52-52z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <defs>
+                                <linearGradient id="canvaGradClean1" x1="0%" y1="100%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#00C4CC"/>
+                                    <stop offset="55%" stop-color="#5A32FA"/>
+                                    <stop offset="100%" stop-color="#7D2AE8"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="64" cy="64" r="52" fill="url(#canvaGradClean1)"/>
+                            <path fill="#fff" d="M78.5 76.2c-3.8 4.9-9.4 8.3-16 8.3-10.7 0-17.8-8.1-17.8-19.5 0-12.5 8.4-22.3 19.6-22.3 6.2 0 11.2 2.8 11.2 7.5 0 3.3-2.3 5.5-5.2 5.5-2.6 0-4.2-1.5-4.7-3.8-.4-1.8-1.3-2.6-3-2.6-5.2 0-9.2 6.4-9.2 14.8 0 7.4 4.1 12.4 10.4 12.4 4.4 0 8.2-2.2 11.2-5.7l3.5 5.4z"/>
+                        </svg>
+                        <span>Canva</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="12" y="12" width="104" height="104" rx="22" fill="#18181B"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M34 44l30 20 30-20M34 84l30-20 30 20"/>
+                        </svg>
+                        <span>CapCut</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="12" y="12" width="104" height="104" rx="22" fill="#00005B"/>
+                            <path fill="#9999FF" d="M36 86V42h17c10 0 16 5.5 16 14.5S63 71 53 71h-7v15H36zm10-23h6.5c4.5 0 7-2.2 7-6.5s-2.5-6.5-7-6.5H46v13zm29 23V54h9v4.5c2-3.2 5.2-5.2 9.5-5.2h1.5v9.2h-2c-5.5 0-8 2.8-8 8.2V86H75z"/>
+                        </svg>
+                        <span>Adobe Premiere</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="34" y="16" width="80" height="96" rx="10" fill="#2B579A"/>
+                            <path fill="#41A5EE" d="M34 16h80v24H34z"/>
+                            <path fill="#185ABD" d="M34 40h80v24H34z"/>
+                            <path fill="#103F91" d="M34 64h80v24H34z"/>
+                            <rect x="12" y="34" width="54" height="60" rx="10" fill="#185ABD"/>
+                            <path fill="#FFFFFF" d="M23 50h6l5 21 5-21h5l5 21 5-21h6l-8 30h-6l-4-18-4 18h-6l-8-30z"/>
+                        </svg>
+                        <span>MS Word</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="34" y="16" width="80" height="96" rx="10" fill="#217346"/>
+                            <path fill="#33C481" d="M34 16h80v24H34z"/>
+                            <path fill="#107C41" d="M34 40h80v24H34z"/>
+                            <path fill="#185C37" d="M34 64h80v24H34z"/>
+                            <rect x="12" y="34" width="54" height="60" rx="10" fill="#107C41"/>
+                            <path fill="#FFFFFF" d="M26 50h8l5 10 5-10h8l-9 14 9 16h-8l-5-11-5 11h-8l9-16-9-14z"/>
+                        </svg>
+                        <span>MS Excel</span>
+                    </div>
+
+                    <!-- Set 2 (Duplikat untuk loop seamless) -->
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#0065A9" d="M94.2 14.3L36.5 67.1 17.6 52.8l-7.6 3.8v14.8l7.6 3.8 18.9-14.3 57.7 52.8 23.8-11.4V25.7z"/>
+                            <path fill="#007ACC" d="M94.2 14.3L36.5 67.1l57.7 46.6 23.8-11.4V25.7z"/>
+                            <path fill="#1F9CF0" d="M94.2 14.3v99.4l23.8-11.4V25.7z"/>
+                            <path fill="#fff" opacity=".25" d="M94.2 38.5L56.8 64l37.4 25.5z"/>
+                        </svg>
+                        <span>VS Code</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#F05032" d="M117.7 58.3L69.7 10.3c-3.1-3.1-8.2-3.1-11.3 0L48.3 20.4l12.7 12.7c3-.9 6.4-.3 8.8 2.1 2.4 2.4 3 5.9 2 8.9l12.2 12.2c3-.9 6.5-.3 8.9 2.1 3.3 3.3 3.3 8.7 0 12-3.3 3.3-8.7 3.3-12 0-2.5-2.5-3.1-6.2-1.9-9.3L67.6 49.7v30c.8.4 1.6.9 2.3 1.6 3.3 3.3 3.3 8.7 0 12-3.3 3.3-8.7 3.3-12 0-3.3-3.3-3.3-8.7 0-12 .8-.8 1.8-1.5 2.8-1.9V49.1c-1-.4-2-1.1-2.8-1.9-2.5-2.5-3.1-6.3-1.8-9.4L43.5 25.2 10.3 58.4c-3.1 3.1-3.1 8.2 0 11.3l48 48c3.1 3.1 8.2 3.1 11.3 0l48-48c3.2-3.1 3.2-8.2.1-11.4z"/>
+                        </svg>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#181717" fill-rule="evenodd" clip-rule="evenodd" d="M64 12C35.3 12 12 35.3 12 64c0 23 14.9 42.5 35.6 49.4 2.6.5 3.6-1.1 3.6-2.5 0-1.2-.1-5.3-.1-9.6-13.1 2.4-16.5-3.2-17.5-6.1-.6-1.5-3.1-6.1-5.3-7.3-1.8-1-4.4-3.4-.1-3.5 4.1-.1 7 3.8 8 5.3 4.7 7.9 12.2 5.7 15.2 4.3.5-3.4 1.8-5.7 3.3-7-11.6-1.3-23.7-5.8-23.7-25.7 0-5.7 2-10.3 5.3-14-.5-1.3-2.3-6.6.5-13.8 0 0 4.4-1.4 14.3 5.3 4.2-1.2 8.6-1.7 13-1.7s8.8.6 13 1.7c9.9-6.7 14.3-5.3 14.3-5.3 2.8 7.2 1 12.5.5 13.8 3.3 3.6 5.3 8.2 5.3 14 0 20-12.2 24.4-23.8 25.7 1.9 1.6 3.5 4.8 3.5 9.6 0 7-.1 12.6-.1 14.3 0 1.4.9 3 3.6 2.5C101.1 106.5 116 87 116 64c0-28.7-23.3-52-52-52z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <defs>
+                                <linearGradient id="canvaGradClean2" x1="0%" y1="100%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#00C4CC"/>
+                                    <stop offset="55%" stop-color="#5A32FA"/>
+                                    <stop offset="100%" stop-color="#7D2AE8"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="64" cy="64" r="52" fill="url(#canvaGradClean2)"/>
+                            <path fill="#fff" d="M78.5 76.2c-3.8 4.9-9.4 8.3-16 8.3-10.7 0-17.8-8.1-17.8-19.5 0-12.5 8.4-22.3 19.6-22.3 6.2 0 11.2 2.8 11.2 7.5 0 3.3-2.3 5.5-5.2 5.5-2.6 0-4.2-1.5-4.7-3.8-.4-1.8-1.3-2.6-3-2.6-5.2 0-9.2 6.4-9.2 14.8 0 7.4 4.1 12.4 10.4 12.4 4.4 0 8.2-2.2 11.2-5.7l3.5 5.4z"/>
+                        </svg>
+                        <span>Canva</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="12" y="12" width="104" height="104" rx="22" fill="#18181B"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M34 44l30 20 30-20M34 84l30-20 30 20"/>
+                        </svg>
+                        <span>CapCut</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="12" y="12" width="104" height="104" rx="22" fill="#00005B"/>
+                            <path fill="#9999FF" d="M36 86V42h17c10 0 16 5.5 16 14.5S63 71 53 71h-7v15H36zm10-23h6.5c4.5 0 7-2.2 7-6.5s-2.5-6.5-7-6.5H46v13zm29 23V54h9v4.5c2-3.2 5.2-5.2 9.5-5.2h1.5v9.2h-2c-5.5 0-8 2.8-8 8.2V86H75z"/>
+                        </svg>
+                        <span>Adobe Premiere</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="34" y="16" width="80" height="96" rx="10" fill="#2B579A"/>
+                            <path fill="#41A5EE" d="M34 16h80v24H34z"/>
+                            <path fill="#185ABD" d="M34 40h80v24H34z"/>
+                            <path fill="#103F91" d="M34 64h80v24H34z"/>
+                            <rect x="12" y="34" width="54" height="60" rx="10" fill="#185ABD"/>
+                            <path fill="#FFFFFF" d="M23 50h6l5 21 5-21h5l5 21 5-21h6l-8 30h-6l-4-18-4 18h-6l-8-30z"/>
+                        </svg>
+                        <span>MS Word</span>
+                    </div>
+
+                    <div class="skill-inline-item">
+                        <svg viewBox="0 0 128 128">
+                            <rect x="34" y="16" width="80" height="96" rx="10" fill="#217346"/>
+                            <path fill="#33C481" d="M34 16h80v24H34z"/>
+                            <path fill="#107C41" d="M34 40h80v24H34z"/>
+                            <path fill="#185C37" d="M34 64h80v24H34z"/>
+                            <rect x="12" y="34" width="54" height="60" rx="10" fill="#107C41"/>
+                            <path fill="#FFFFFF" d="M26 50h8l5 10 5-10h8l-9 14 9 16h-8l-5-11-5 11h-8l9-16-9-14z"/>
+                        </svg>
+                        <span>MS Excel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
